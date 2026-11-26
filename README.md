@@ -4,12 +4,12 @@
 
 # dotnet-skills
 
-**Production-grade AI agent skills for .NET & React development.**
+**Production-grade AI agent skills for .NET development.**
 
 Works with Claude Code, Cursor, Codex, and any coding agent that reads `SKILL.md` files.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-6-green.svg)](#the-skills)
+[![Skills](https://img.shields.io/badge/skills-7-green.svg)](#the-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 </div>
@@ -29,7 +29,8 @@ These skills give your agent the review checklist and the conventions up front, 
 | [aspnet-core-api-review](skills/aspnet-core-api-review/SKILL.md) | Reviews controllers and minimal APIs: routing, status codes, validation, async, pagination, authorization |
 | [ef-core-performance](skills/ef-core-performance/SKILL.md) | Finds and fixes the seven EF Core patterns that cause almost all production slowdowns |
 | [clean-architecture-scaffold](skills/clean-architecture-scaffold/SKILL.md) | Scaffolds features as vertical slices that respect the dependency rule |
-| [react-typescript-standards](skills/react-typescript-standards/SKILL.md) | One boring, consistent standard for components, hooks, state, and strict TypeScript |
+| [modern-csharp-idioms](skills/modern-csharp-idioms/SKILL.md) | Modernizes C#: records, pattern matching, nullable reference types, collection expressions |
+| [dotnet-observability](skills/dotnet-observability/SKILL.md) | Structured logging, OpenTelemetry traces and metrics, and health checks that mean something |
 | [dotnet-security-review](skills/dotnet-security-review/SKILL.md) | Audits for the vulnerabilities that actually ship: BOLA, weak JWT validation, leaked secrets, broken CORS |
 | [xunit-testing-patterns](skills/xunit-testing-patterns/SKILL.md) | Idiomatic xUnit: naming, theories, fixtures, Testcontainers, and tests that fail for the right reason |
 
@@ -59,13 +60,15 @@ dotnet-skills/
 ├── skills/
 │   ├── aspnet-core-api-review/
 │   │   └── SKILL.md
-│   ├── ef-core-performance/
-│   │   └── SKILL.md
 │   ├── clean-architecture-scaffold/
 │   │   └── SKILL.md
-│   ├── react-typescript-standards/
+│   ├── dotnet-observability/
 │   │   └── SKILL.md
 │   ├── dotnet-security-review/
+│   │   └── SKILL.md
+│   ├── ef-core-performance/
+│   │   └── SKILL.md
+│   ├── modern-csharp-idioms/
 │   │   └── SKILL.md
 │   └── xunit-testing-patterns/
 │       └── SKILL.md
