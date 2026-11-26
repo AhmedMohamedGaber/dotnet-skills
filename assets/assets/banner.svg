@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+  <defs>
+    <linearGradient id="violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="faint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="faintR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="420" fill="#0d1117"/>
+
+  <!-- left circuit traces -->
+  <g stroke="url(#faint)" stroke-width="2.5" fill="none">
+    <path d="M0 70 H150 L210 130 H330"/>
+    <path d="M0 160 H120 L190 230 H300"/>
+    <path d="M0 260 H140 L200 320 H340"/>
+    <path d="M0 350 H110 L170 290 H280"/>
+  </g>
+  <g fill="#8b5cf6">
+    <circle cx="330" cy="130" r="7"/>
+    <circle cx="300" cy="230" r="7"/>
+    <circle cx="340" cy="320" r="7"/>
+    <circle cx="280" cy="290" r="7"/>
+  </g>
+  <!-- right circuit traces -->
+  <g stroke="url(#faintR)" stroke-width="2.5" fill="none">
+    <path d="M1600 80 H1450 L1390 140 H1280"/>
+    <path d="M1600 180 H1480 L1410 250 H1310"/>
+    <path d="M1600 280 H1460 L1400 340 H1290"/>
+    <path d="M1600 360 H1490 L1430 300 H1330"/>
+  </g>
+  <g fill="#8b5cf6">
+    <circle cx="1280" cy="140" r="7"/>
+    <circle cx="1310" cy="250" r="7"/>
+    <circle cx="1290" cy="340" r="7"/>
+    <circle cx="1330" cy="300" r="7"/>
+  </g>
+
+  <!-- code brackets -->
+  <text x="215" y="225" font-family="Menlo, Consolas, monospace" font-size="72" fill="#8b5cf6" opacity="0.9" filter="url(#glow)">&lt;/&gt;</text>
+  <text x="1300" y="225" font-family="Menlo, Consolas, monospace" font-size="72" fill="#8b5cf6" opacity="0.9" filter="url(#glow)">&lt;/&gt;</text>
+
+  <!-- robot -->
+  <g transform="translate(1180,120)" filter="url(#glow)">
+    <rect x="0" y="40" width="110" height="90" rx="26" fill="url(#violet)"/>
+    <rect x="14" y="62" width="82" height="46" rx="18" fill="#0d1117"/>
+    <path d="M34 88 a9 9 0 0 1 18 0" stroke="#a78bfa" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M60 88 a9 9 0 0 1 18 0" stroke="#a78bfa" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <line x1="55" y1="40" x2="55" y2="16" stroke="#8b5cf6" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="55" cy="12" r="8" fill="#a78bfa"/>
+    <rect x="-14" y="66" width="12" height="34" rx="6" fill="#7c3aed"/>
+    <rect x="112" y="66" width="12" height="34" rx="6" fill="#7c3aed"/>
+  </g>
+
+  <!-- title -->
+  <text x="800" y="205" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="96" font-weight="800" fill="#f0f6fc" letter-spacing="-2">dotnet-skills</text>
+  <text x="800" y="270" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="34" fill="#9da7b3">AI agent skills for .NET &amp; React</text>
+</svg>
