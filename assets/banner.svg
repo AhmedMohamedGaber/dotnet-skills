@@ -65,5 +65,5 @@
 
   <!-- title -->
   <text x="800" y="205" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="96" font-weight="800" fill="#f0f6fc" letter-spacing="-2">dotnet-skills</text>
-  <text x="800" y="270" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="34" fill="#9da7b3">AI agent skills for .NET &amp; React</text>
+  <text x="800" y="270" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="34" fill="#9da7b3">AI agent skills for .NET</text>
 </svg>
